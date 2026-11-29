@@ -17,6 +17,7 @@ $ conda create -m MyRAG python=3.11.15
 $ conda activate MyRAG
 ```
 
+
 ## Installation
 
 ### Install the required packages 
