@@ -1,0 +1,58 @@
+{
+	"info": {
+		"_postman_id": "84a7baa2-54ae-4c8c-a5af-2fab5ceddd8e",
+		"name": "RAG-app",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "60484243",
+		"_collection_link": "https://omarahmbelt113-984084.postman.co/workspace/Omar-Al-Beltagy's-Workspace~f077cff7-0ab3-4e07-8241-110d737c03c7/collection/60484243-84a7baa2-54ae-4c8c-a5af-2fab5ceddd8e?action=share&source=collection_link&creator=60484243"
+	},
+	"item": [
+		{
+			"name": "welcomeRequest",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{api}}/welcome",
+					"host": [
+						"{{api}}"
+					],
+					"path": [
+						"welcome"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "api",
+			"value": ""
+		}
+	]
+}
