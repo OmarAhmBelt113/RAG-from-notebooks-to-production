@@ -16,3 +16,21 @@ $ conda create -m MyRAG python=3.11.15
 ```bash
 $ conda activate MyRAG
 ```
+
+## Installation
+
+### Install the required packages 
+```bash
+$ pip install -r requirements.txt
+```
+### Setup the requirement variables 
+```bash
+$ cp .env.example .env
+```
+
+set your environment variables in the `.env` file. Like `GOOGLE_API_KEY` value
+
+
+## Postman collection
+Download Postman collection from dedicated store for your OS, or from [Postman_documentation](https://learning.postman.com/docs/getting-started/installation/install-app)
+
