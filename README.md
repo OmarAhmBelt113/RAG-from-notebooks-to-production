@@ -31,6 +31,11 @@ $ cp .env.example .env
 
 set your environment variables in the `.env` file. Like `GOOGLE_API_KEY` value
 
+## Run the FastAPI server
+```bash
+$ uvicorn main:app --reload --host 0.0.0.0 --port 5000
+```
+
 
 ## Postman collection
 Download Postman collection from dedicated store for your OS, or from [Postman_documentation](https://learning.postman.com/docs/getting-started/installation/install-app)
